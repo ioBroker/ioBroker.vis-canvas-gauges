@@ -52,6 +52,7 @@
     "screenshots": "cd src-widgets && node preview/screenshots.mjs",
     "lint": "eslint -c eslint.config.mjs",
     "test": "mocha --exit",
+    "test:integration": "mocha --exit",
     "test:package": "mocha test/testPackageFiles --exit",
     "npm": "npm i && cd src-widgets && npm i",
     "update-packages": "npx -y npm-check-updates --upgrade && cd src-widgets && npx -y npm-check-updates --upgrade",
